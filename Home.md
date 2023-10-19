@@ -1,4 +1,8 @@
 Welcome to the lucky-robots wiki!
 
-https://github.com/lucky-robots/lucky-robots/assets/203507/cefb7a97-b15f-4f04-9bb3-22efcccb8440
+Where We're With Everything?
+
+https://github.com/lucky-robots/lucky-robots/assets/203507/b4db8da0-a14e-4f41-a6a0-ef3e2ea7a31c
+
+
 
